@@ -2,6 +2,7 @@
    <modelVersion>4.0.0</modelVersion>
 
    <properties>
+      <docker.skip>true</docker.skip>
       <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
       <sureFireOptions11 />
       <sureFireForks11>false</sureFireForks11>
@@ -270,25 +271,25 @@
             </executions>
          </plugin>
 
-         <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-toolchains-plugin</artifactId>
-            <version>1.1</version>
-            <executions>
-               <execution>
-                  <goals>
-                     <goal>toolchain</goal>
-                  </goals>
-               </execution>
-            </executions>
-            <configuration>
-               <toolchains>
-                  <paths>
-                     <id>java</id>
-                  </paths>
-               </toolchains>
-            </configuration>
-         </plugin>
+<!--         <plugin>-->
+<!--            <groupId>org.apache.maven.plugins</groupId>-->
+<!--            <artifactId>maven-toolchains-plugin</artifactId>-->
+<!--            <version>1.1</version>-->
+<!--            <executions>-->
+<!--               <execution>-->
+<!--                  <goals>-->
+<!--                     <goal>toolchain</goal>-->
+<!--                  </goals>-->
+<!--               </execution>-->
+<!--            </executions>-->
+<!--            <configuration>-->
+<!--               <toolchains>-->
+<!--                  <paths>-->
+<!--                     <id>java</id>-->
+<!--                  </paths>-->
+<!--               </toolchains>-->
+<!--            </configuration>-->
+<!--         </plugin>-->
 
          <plugin>
             <artifactId>maven-dependency-plugin</artifactId>
